@@ -1,0 +1,30 @@
+:root {
+  color: #101c32;
+  background: #f3f6f7;
+  font-family: system-ui, sans-serif;
+  line-height: 1.65;
+}
+
+main {
+  max-width: 43rem;
+  margin: 0 auto;
+  padding: 2.5rem 1.25rem 4rem;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.2rem;
+  border-bottom: 1px solid #ccd6dc;
+  padding-bottom: .8rem;
+}
+
+a {
+  color: #005c53;
+  overflow-wrap: anywhere;
+}
+
+a[aria-current] { font-weight: 700; }
+h1 { margin: 1.6rem 0 .4rem; }
+h2 { margin: 1.7rem 0 .4rem; font-size: 1.2rem; }
+p, ol { margin-top: .4rem; }
